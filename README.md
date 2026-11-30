@@ -54,3 +54,7 @@ pasó a ser un generador de banderas nórdicas con proporciones correctas.
 - Gabriela Rocano: bandera
 
 Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
